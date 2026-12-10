@@ -1,1 +1,34 @@
-/* В этом файле будут храниться все значения переменных в исходном состоянии, а так же их изменения в зависимости от ширины устройства */
+:root {
+  --main-font: "Inter", Arial, sans-serif;
+  --accent-font: "PressStart2P", fantasy;
+
+  --main-text-color: #000000;
+  --accent-color: #ff0000;
+  --heart-color: #ff0000;
+  --heart-contour-color: #000000;
+  --heart-sparks-color: #ff0000;
+
+  --outline-color: #ffffff;
+  --border-color: #000000;
+
+  --background-gradient:
+    repeating-linear-gradient(
+      to right,
+      #d3d3d3 0 2px,
+      transparent 2px 4px
+    ),
+    repeating-linear-gradient(
+      to bottom,
+      #d3d3d3 0 2px,
+      transparent 2px 4px
+    ),
+    linear-gradient(
+      to bottom,
+      #e7e7e7 0.01%,
+      #1a1a1a 100%
+    );
+
+  --content-width: clamp(320px, 100%, 700px);
+  --card-title-weight: 700;
+  --card-text-weight: 400;
+}

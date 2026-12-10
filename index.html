@@ -1,18 +1,316 @@
 <!DOCTYPE html>
 <html lang="ru">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Закрывающий тег</title>
-    <link rel="stylesheet" href="./fonts/fonts.css" />
-    <link rel="stylesheet" href="./styles/variables.css" />
-    <link rel="stylesheet" href="./styles/globals.css" />
-    <link rel="stylesheet" href="./styles/style.css" />
-    <link rel="stylesheet" href="./styles/animations.css" />
-  </head>
-  <body class="page">
-    <header class="header"></header>
-    <main></main>
-    <script src="./scripts/like.js"></script>
-  </body>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="История моего обучения на курсе">
+  <title>Закрывающий тег</title>
+  <link rel="icon" href="./svg/favicon.svg" type="image/svg+xml">
+
+  <link rel="icon" href="./favicon.ico">
+  <link rel="stylesheet" href="./fonts/fonts.css">
+  <link rel="stylesheet" href="./styles/variables.css">
+  <link rel="stylesheet" href="./styles/globals.css">
+  <link rel="stylesheet" href="./styles/style.css">
+  <link rel="stylesheet" href="./styles/animations.css">
+</head>
+
+<body class="page">
+
+  <!-- SVG-символ дискеты -->
+  <svg class="visually-hidden" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="floppy-disk" viewBox="0 0 21 21">
+      <path d="M3 1H16L20 5V20H1V1H3Z"
+        fill="none" stroke="currentColor" stroke-width="2"/>
+      <path d="M5 1V7H15V1M5 20V12H16V20"
+        fill="none" stroke="currentColor" stroke-width="2"/>
+    </symbol>
+  </svg>
+
+  <header class="header content-width">
+    <h1 class="header__title">&lt;/HTML&gt;</h1>
+    <p class="header__subtitle">ЗАКРЫВАЮЩИЙ ТЕГ</p>
+  </header>
+
+  <main class="content content-width">
+
+    <!-- Карточка 1 -->
+    <article class="card">
+      <h2 class="card__title">Фритрек и нулевой спринт: Подготовка к работе</h2>
+      <div class="card__image-container">
+        <img class="card__image filter-start"
+          src="./images/image%20(1).png"
+          alt="Начало обучения">
+        <span class="card__image-label">Начало пути</span>
+      </div>
+      <div class="card__content">
+        <p>Это было самое начало пути. Впереди было много нового, интересного и немного непонятного. Нужно было разобраться с инструментами и подготовиться к настоящей работе.</p>
+        <p>Постепенно я освоилась и сделала первые шаги в обучении.</p>
+        <div class="card__actions">
+          <button class="card__icon-button" type="button" aria-label="Поставить лайк">
+            <svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
+              <g class="heart">
+                <path class="core" d="M19.5 33S2 21 2 12C2 1 16 0 19.5 10 23 0 37 1 37 12 37 21 19.5 33 19.5 33Z"/>
+                <path class="contour" d="M19.5 33S2 21 2 12C2 1 16 0 19.5 10 23 0 37 1 37 12 37 21 19.5 33 19.5 33Z"/>
+                <path class="main-body" d="M19.5 33S2 21 2 12C2 1 16 0 19.5 10 23 0 37 1 37 12 37 21 19.5 33 19.5 33Z"/>
+              </g>
+              <path class="sparks" d="M19 0V-5M3 4L-1 0M35 4L39 0"/>
+            </svg>
+          </button>
+          <button class="card__like-button button" type="button">
+            <span class="button__text">Like</span>
+          </button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Карточка 2 -->
+    <article class="card">
+      <h2 class="card__title">1 спринт: Я — чистый лист</h2>
+      <div class="card__image-container">
+        <img class="card__image filter-first"
+          src="./images/image%20(2).png"
+          alt="Первый спринт">
+        <span class="card__image-label">Первые шаги</span>
+      </div>
+      <div class="card__content">
+        <p>Первый спринт стал знакомством с основами HTML и CSS. Сначала всё казалось непривычным, но постепенно отдельные элементы начали складываться в целую страницу.</p>
+        <p>Я училась не бояться ошибок и разбираться в том, как устроена вёрстка.</p>
+        <div class="card__actions">
+          <button class="card__icon-button" type="button" aria-label="Поставить лайк">
+            <svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
+              <g class="heart">
+                <path class="core" d="M19.5 33S2 21 2 12C2 1 16 0 19.5 10 23 0 37 1 37 12 37 21 19.5 33 19.5 33Z"/>
+                <path class="contour" d="M19.5 33S2 21 2 12C2 1 16 0 19.5 10 23 0 37 1 37 12 37 21 19.5 33 19.5 33Z"/>
+                <path class="main-body" d="M19.5 33S2 21 2 12C2 1 16 0 19.5 10 23 0 37 1 37 12 37 21 19.5 33 19.5 33Z"/>
+              </g>
+              <path class="sparks" d="M19 0V-5M3 4L-1 0M35 4L39 0"/>
+            </svg>
+          </button>
+          <button class="card__like-button button" type="button">
+            <span class="button__text">Like</span>
+          </button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Карточка 3 -->
+    <article class="card">
+      <h2 class="card__title">1 спринт: А если не получится?</h2>
+      <div class="card__image-container">
+        <img class="card__image filter-second"
+          src="./images/image%20(3).png"
+          alt="Продолжение первого спринта">
+        <span class="card__image-label">Преодоление</span>
+      </div>
+      <div class="card__content">
+        <p>Не всё получалось с первого раза. Иногда приходилось возвращаться к заданиям, перечитывать теорию и искать причину ошибки.</p>
+        <p>Я поняла, что ошибки — это часть обучения, а не повод останавливаться.</p>
+        <div class="card__actions">
+          <button class="card__icon-button" type="button" aria-label="Поставить лайк">
+            <svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
+              <g class="heart">
+                <path class="core" d="M19.5 33S2 21 2 12C2 1 16 0 19.5 10 23 0 37 1 37 12 37 21 19.5 33 19.5 33Z"/>
+                <path class="contour" d="M19.5 33S2 21 2 12C2 1 16 0 19.5 10 23 0 37 1 37 12 37 21 19.5 33 19.5 33Z"/>
+                <path class="main-body" d="M19.5 33S2 21 2 12C2 1 16 0 19.5 10 23 0 37 1 37 12 37 21 19.5 33 19.5 33Z"/>
+              </g>
+              <path class="sparks" d="M19 0V-5M3 4L-1 0M35 4L39 0"/>
+            </svg>
+          </button>
+          <button class="card__like-button button" type="button">
+            <span class="button__text">Like</span>
+          </button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Карточка 4 -->
+    <article class="card">
+      <h2 class="card__title">2 спринт: Погоня за идеалом</h2>
+      <div class="card__image-container">
+        <img class="card__image filter-third"
+          src="./images/image%20(4).png"
+          alt="Второй спринт">
+        <span class="card__image-label">Новые знания</span>
+      </div>
+      <div class="card__content">
+        <p>Во втором спринте стало больше практики. Я знакомилась с новыми возможностями CSS и училась делать страницы аккуратными и адаптивными.</p>
+        <p>Особенно важно было научиться замечать детали и проверять свою работу.</p>
+        <div class="card__actions">
+          <button class="card__icon-button" type="button" aria-label="Поставить лайк">
+            <svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
+              <g class="heart">
+                <path class="core" d="M19.5 33S2 21 2 12C2 1 16 0 19.5 10 23 0 37 1 37 12 37 21 19.5 33 19.5 33Z"/>
+                <path class="contour" d="M19.5 33S2 21 2 12C2 1 16 0 19.5 10 23 0 37 1 37 12 37 21 19.5 33 19.5 33Z"/>
+                <path class="main-body" d="M19.5 33S2 21 2 12C2 1 16 0 19.5 10 23 0 37 1 37 12 37 21 19.5 33 19.5 33Z"/>
+              </g>
+              <path class="sparks" d="M19 0V-5M3 4L-1 0M35 4L39 0"/>
+            </svg>
+          </button>
+          <button class="card__like-button button" type="button">
+            <span class="button__text">Like</span>
+          </button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Карточка 5 -->
+    <article class="card">
+      <h2 class="card__title">2 спринт: О тех, кто рядом</h2>
+      <div class="card__image-container">
+        <img class="card__image filter-fourth"
+          src="./images/image%20(5).png"
+          alt="Обучение во втором спринте">
+        <span class="card__image-label">Поддержка</span>
+      </div>
+      <div class="card__content">
+        <p>На обучении важно не только самостоятельно искать ответы, но и не стесняться обращаться за помощью. Разборы и подсказки помогали двигаться дальше.</p>
+        <p>Я увидела, как много значит поддержка и обмен опытом.</p>
+        <div class="card__actions">
+          <button class="card__icon-button" type="button" aria-label="Поставить лайк">
+            <svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
+              <g class="heart">
+                <path class="core" d="M19.5 33S2 21 2 12C2 1 16 0 19.5 10 23 0 37 1 37 12 37 21 19.5 33 19.5 33Z"/>
+                <path class="contour" d="M19.5 33S2 21 2 12C2 1 16 0 19.5 10 23 0 37 1 37 12 37 21 19.5 33 19.5 33Z"/>
+                <path class="main-body" d="M19.5 33S2 21 2 12C2 1 16 0 19.5 10 23 0 37 1 37 12 37 21 19.5 33 19.5 33Z"/>
+              </g>
+              <path class="sparks" d="M19 0V-5M3 4L-1 0M35 4L39 0"/>
+            </svg>
+          </button>
+          <button class="card__like-button button" type="button">
+            <span class="button__text">Like</span>
+          </button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Карточка 6 -->
+    <article class="card">
+      <h2 class="card__title">3 спринт: Когда опускаются руки</h2>
+      <div class="card__image-container">
+        <img class="card__image filter-fifth"
+          src="./images/image%20(6).png"
+          alt="Третий спринт">
+        <span class="card__image-label">Не сдаваться</span>
+      </div>
+      <div class="card__content">
+        <p>К третьему спринту заданий стало больше, а темы — сложнее. Бывали моменты, когда хотелось отложить задачу и вернуться к ней позже.</p>
+        <p>Но каждый законченный этап напоминал, что я могу справиться, если двигаться постепенно.</p>
+        <div class="card__actions">
+          <button class="card__icon-button" type="button" aria-label="Поставить лайк">
+            <svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
+              <g class="heart">
+                <path class="core" d="M19.5 33S2 21 2 12C2 1 16 0 19.5 10 23 0 37 1 37 12 37 21 19.5 33 19.5 33Z"/>
+                <path class="contour" d="M19.5 33S2 21 2 12C2 1 16 0 19.5 10 23 0 37 1 37 12 37 21 19.5 33 19.5 33Z"/>
+                <path class="main-body" d="M19.5 33S2 21 2 12C2 1 16 0 19.5 10 23 0 37 1 37 12 37 21 19.5 33 19.5 33Z"/>
+              </g>
+              <path class="sparks" d="M19 0V-5M3 4L-1 0M35 4L39 0"/>
+            </svg>
+          </button>
+          <button class="card__like-button button" type="button">
+            <span class="button__text">Like</span>
+          </button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Карточка 7 -->
+    <article class="card">
+      <h2 class="card__title">3 спринт: Место, где нам хорошо</h2>
+      <div class="card__image-container">
+        <img class="card__image filter-sixth"
+          src="./images/image%20(7).png"
+          alt="Завершение третьего спринта">
+        <span class="card__image-label">Свой ритм</span>
+      </div>
+      <div class="card__content">
+        <p>Со временем я стала увереннее ориентироваться в проекте и лучше понимать, как организовать свою работу. Появилось ощущение, что я уже не просто повторяю примеры, а действительно учусь создавать своё.</p>
+        <p>Это был важный шаг к самостоятельности.</p>
+        <div class="card__actions">
+          <button class="card__icon-button" type="button" aria-label="Поставить лайк">
+            <svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
+              <g class="heart">
+                <path class="core" d="M19.5 33S2 21 2 12C2 1 16 0 19.5 10 23 0 37 1 37 12 37 21 19.5 33 19.5 33Z"/>
+                <path class="contour" d="M19.5 33S2 21 2 12C2 1 16 0 19.5 10 23 0 37 1 37 12 37 21 19.5 33 19.5 33Z"/>
+                <path class="main-body" d="M19.5 33S2 21 2 12C2 1 16 0 19.5 10 23 0 37 1 37 12 37 21 19.5 33 19.5 33Z"/>
+              </g>
+              <path class="sparks" d="M19 0V-5M3 4L-1 0M35 4L39 0"/>
+            </svg>
+          </button>
+          <button class="card__like-button button" type="button">
+            <span class="button__text">Like</span>
+          </button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Карточка 8 -->
+    <article class="card">
+      <h2 class="card__title">4 спринт: Вот это да!</h2>
+      <div class="card__image-container">
+        <img class="card__image filter-seventh"
+          src="./images/image%20(8).png"
+          alt="Финальный проект">
+        <span class="card__image-label">Финал</span>
+      </div>
+      <div class="card__content">
+        <p>Вот и финальный проект! За время обучения я прошла большой путь: от первых шагов в HTML и CSS до самостоятельной работы над полноценной страницей.</p>
+        <p>Теперь я знаю гораздо больше, чем в начале, и понимаю, сколько всего ещё можно освоить.</p>
+        <div class="card__actions">
+          <button class="card__icon-button" type="button" aria-label="Поставить лайк">
+            <svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
+              <g class="heart">
+                <path class="core" d="M19.5 33S2 21 2 12C2 1 16 0 19.5 10 23 0 37 1 37 12 37 21 19.5 33 19.5 33Z"/>
+                <path class="contour" d="M19.5 33S2 21 2 12C2 1 16 0 19.5 10 23 0 37 1 37 12 37 21 19.5 33 19.5 33Z"/>
+                <path class="main-body" d="M19.5 33S2 21 2 12C2 1 16 0 19.5 10 23 0 37 1 37 12 37 21 19.5 33 19.5 33Z"/>
+              </g>
+              <path class="sparks" d="M19 0V-5M3 4L-1 0M35 4L39 0"/>
+            </svg>
+          </button>
+          <button class="card__like-button button" type="button">
+            <span class="button__text">Like</span>
+          </button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Кнопка открытия диалога -->
+    <button class="save-button button" type="button" id="save-button">
+      <svg class="save-button__icon" aria-hidden="true">
+        <use href="#floppy-disk"></use>
+      </svg>
+      <span class="button__text">Сохранить на память</span>
+    </button>
+
+  </main>
+
+  <!-- Диалоговое окно -->
+  <dialog class="dialog" id="save-dialog">
+    <div class="dialog__content">
+      <svg class="dialog__icon" aria-hidden="true">
+        <use href="#floppy-disk"></use>
+      </svg>
+      <p class="dialog__text">Вставьте дискету, чтобы продолжить</p>
+    </div>
+    <button class="dialog__button button" type="button" id="close-dialog">
+      <span class="button__text">ОК</span>
+    </button>
+  </dialog>
+
+  <script src="./scripts/like.js"></script>
+  <script>
+    const saveButton = document.querySelector('#save-button');
+    const saveDialog = document.querySelector('#save-dialog');
+    const closeDialog = document.querySelector('#close-dialog');
+
+    saveButton.addEventListener('click', () => {
+      saveDialog.showModal();
+    });
+
+    closeDialog.addEventListener('click', () => {
+      saveDialog.close();
+    });
+  </script>
+
+</body>
 </html>
